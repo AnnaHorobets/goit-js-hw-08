@@ -1,0 +1,24 @@
+ul {
+  list-style: none;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-left: 0;
+  padding: 28px 0;
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
+.gallery-image {
+  width: 360px;
+  height: 200px;
+  transition: transform 250ms ease;
+}
+.gallery-image:hover {
+  transform: scale(1.04);
+}
+.basicLightbox {
+  background: rgba(46, 47, 66, 0.8);
+}
